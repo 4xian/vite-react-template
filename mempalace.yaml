@@ -1,0 +1,14 @@
+wing: vite_react_template
+rooms:
+  - name: public
+    description: Files from public/
+  - name: src
+    description: Files from src/
+  - name: testing
+    description: Files from tests/
+  - name: design
+    description: Files from assets/
+  - name: frontend
+    description: Files from components/
+  - name: general
+    description: Files that don't fit other rooms

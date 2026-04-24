@@ -1,0 +1,54 @@
+{
+  "app": {
+    "name": "Vite React 模板",
+    "description": "一个集成了完整 React 生态的现代化前端项目模板"
+  },
+  "nav": {
+    "home": "首页",
+    "login": "登录",
+    "logout": "退出登录"
+  },
+  "common": {
+    "loading": "加载中...",
+    "error": "发生错误",
+    "retry": "重试",
+    "confirm": "确认",
+    "cancel": "取消",
+    "save": "保存",
+    "delete": "删除",
+    "edit": "编辑",
+    "search": "搜索"
+  },
+  "auth": {
+    "email": "邮箱",
+    "password": "密码",
+    "login": "登录",
+    "loginSuccess": "登录成功",
+    "loginFailed": "登录失败"
+  },
+  "home": {
+    "themeAndI18n": "主题 & 国际化",
+    "currentTheme": "当前主题",
+    "zustandExample": "Zustand Store 示例",
+    "zustandDesc": "全局状态管理，支持 devtools + persist",
+    "sidebarStatus": "侧边栏状态",
+    "expanded": "已展开",
+    "collapsed": "已收起",
+    "toggleSidebar": "切换侧边栏",
+    "shadcnExample": "shadcn/ui 组件示例",
+    "shadcnDesc": "Button、Input、Badge、Card 等基础组件",
+    "buttonVariants": "Button 变体",
+    "buttonSizes": "Button 尺寸",
+    "inputExample": "Input 输入框",
+    "inputPlaceholder": "输入内容...",
+    "submit": "提交",
+    "badgeExample": "Badge 标签",
+    "toastExample": "Sonner Toast 通知",
+    "toastDesc": "替代 shadcn 内置 toast 的现代通知方案",
+    "mswTableExample": "MSW + TanStack Table 示例",
+    "mswTableDesc": "查看一个最小可运行的列表页示例，包含 mock 接口与表格渲染。",
+    "openUserList": "打开用户列表示例",
+    "routerConfig": "路由配置说明",
+    "routerDesc": "React Router v7，Vitest 配置已从 Vite 主配置中拆分"
+  }
+}

@@ -1,0 +1,54 @@
+{
+  "app": {
+    "name": "Vite React Template",
+    "description": "A modern frontend project template with full React ecosystem"
+  },
+  "nav": {
+    "home": "Home",
+    "login": "Login",
+    "logout": "Logout"
+  },
+  "common": {
+    "loading": "Loading...",
+    "error": "An error occurred",
+    "retry": "Retry",
+    "confirm": "Confirm",
+    "cancel": "Cancel",
+    "save": "Save",
+    "delete": "Delete",
+    "edit": "Edit",
+    "search": "Search"
+  },
+  "auth": {
+    "email": "Email",
+    "password": "Password",
+    "login": "Login",
+    "loginSuccess": "Login successful",
+    "loginFailed": "Login failed"
+  },
+  "home": {
+    "themeAndI18n": "Theme & i18n",
+    "currentTheme": "Current theme",
+    "zustandExample": "Zustand Store Example",
+    "zustandDesc": "Global state management with devtools + persist",
+    "sidebarStatus": "Sidebar status",
+    "expanded": "Expanded",
+    "collapsed": "Collapsed",
+    "toggleSidebar": "Toggle Sidebar",
+    "shadcnExample": "shadcn/ui Component Examples",
+    "shadcnDesc": "Button, Input, Badge, Card and other basic components",
+    "buttonVariants": "Button Variants",
+    "buttonSizes": "Button Sizes",
+    "inputExample": "Input Example",
+    "inputPlaceholder": "Enter content...",
+    "submit": "Submit",
+    "badgeExample": "Badge Example",
+    "toastExample": "Sonner Toast Notifications",
+    "toastDesc": "Modern notification solution replacing shadcn built-in toast",
+    "mswTableExample": "MSW + TanStack Table Example",
+    "mswTableDesc": "View a minimal runnable list page example with mock API and table rendering.",
+    "openUserList": "Open User List Example",
+    "routerConfig": "Router Configuration",
+    "routerDesc": "React Router v7, Vitest config separated from Vite main config"
+  }
+}
